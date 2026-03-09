@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GuardianEye Settings</title>
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="images/icon16.png" alt="GuardianEye">
+      <h1>🛡️ GuardianEye Settings</h1>
+    </div>
+    
+    <div class="success" id="successMsg">✓ Settings saved successfully!</div>
+
+    <div class="section">
+      <h2>Detection Sensitivity</h2>
+      <p class="description">Choose how strict the NSFW detection should be</p>
+      <select id="sensitivity" class="input-field">
+        <option value="strict">Strict (Most Protective)</option>
+        <option value="moderate">Moderate (Balanced)</option>
+        <option value="relaxed">Relaxed (Least Restrictive)</option>
+      </select>
+      <div class="info">
+        Strict mode blocks more content but may have false positives. Relaxed mode is more permissive.
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Filter Action</h2>
+      <p class="description">What should happen when NSFW content is detected?</p>
+      <div class="radio-group">
+        <label class="radio-option">
+          <input type="radio" name="action" value="replace">
+          <span>Replace with safe image</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="action" value="blur">
+          <span>Blur (click to reveal)</span>
+        </label>
+        <label class="radio-option">
+          <input type="radio" name="action" value="hide">
+          <span>Hide completely</span>
+        </label>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Whitelisted Domains</h2>
+      <p class="description">Sites where GuardianEye will be disabled (one per line)</p>
+      <textarea id="whitelist" class="input-field" placeholder="example.com&#10;trusted-site.org" rows="5"></textarea>
+      <div class="info">
+        Add domains you trust. The extension won't filter content on these sites.
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Blacklisted Domains</h2>
+      <p class="description">Sites where GuardianEye will be extra strict (one per line)</p>
+      <textarea id="blacklist" class="input-field" placeholder="suspicious-site.com" rows="5"></textarea>
+      <div class="info">
+        Add domains where you want maximum protection regardless of sensitivity setting.
+      </div>
+    </div>
+
+    <button class="save-btn" id="saveBtn">Save Settings</button>
+  </div>
+
+  <script src="options.js"></script>
+</body>
+</html>

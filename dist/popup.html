@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>GuardianEye</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <img src="images/icon16.jpg" alt="GuardianEye" class="logo">
+      <h1>GuardianEye</h1>
+    </div>
+    
+    <div class="toggle-section">
+      <span class="toggle-label">Protection</span>
+      <label class="switch">
+        <input type="checkbox" id="enableToggle" checked>
+        <span class="slider"></span>
+      </label>
+    </div>
+
+    <div class="stats">
+      <div class="stat-item">
+        <span class="stat-label">Blocked Today</span>
+        <span class="stat-value" id="blockedCount">0</span>
+      </div>
+      <div class="stat-item">
+        <span class="stat-label">Current Site</span>
+        <span class="stat-value" id="siteStatus">Protected</span>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary" id="settingsBtn">⚙️ Settings</button>
+      <button class="btn btn-secondary" id="resetBtn">Reset Stats</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

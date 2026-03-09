@@ -1,7 +1,7 @@
 {
-  "name": "BlockySite",
-  "version": "1.0.0",
-  "description": "A simple NSFW filter extension for chrome, built as a part of school project, Hope you like it...!!",
+  "name": "GuardianEye",
+  "version": "2.0.0",
+  "description": "Advanced content filter with customizable settings, statistics, and multiple filter modes for NSFW and gore detection",
   "author": "Chetan KH511",
   "homepage_url": "https://github.com/Chetan-KH511/nsfw-miniproject/",
   "permissions": [
@@ -32,19 +32,21 @@
       "run_at": "document_start"
     }
   ],
-  "page_action": {
+  "browser_action": {
+    "default_popup": "popup.html",
     "default_icon": {
       "16": "images/icon16.png",
-      "32": "images/icon32.png",
-      "48": "images/icon48.png",
-      "128": "images/icon128.png"
+      "32": "images/icon16.png",
+      "48": "images/icon16.png",
+      "128": "images/icon16.png"
     }
   },
+  "options_page": "options.html",
   "icons": {
     "16": "images/icon16.png",
-    "32": "images/icon32.png",
-    "48": "images/icon48.png",
-    "128": "images/icon128.png"
+    "32": "images/icon16.png",
+    "48": "images/icon16.png",
+    "128": "images/icon16.png"
   },
   "web_accessible_resources": [
     "models/*", "images/*", "replacements/*"
